@@ -1,0 +1,254 @@
+<!DOCTYPE html>
+<html lang="nl">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Wrist Rider – GPX-navigatie voor mountainbikers op de Apple Watch</title>
+<meta name="description" content="Wrist Rider leidt je op je Apple Watch langs GPX-routes tijdens het mountainbiken: een 3D-kaart die offline werkt, een tik voor elke bocht, de klims die komen, en elke rit in Apple Gezondheid.">
+<link rel="canonical" href="https://abko.github.io/wristrider-site/nl/">
+<link rel="alternate" hreflang="en" href="https://abko.github.io/wristrider-site/">
+<link rel="alternate" hreflang="nl" href="https://abko.github.io/wristrider-site/nl/">
+<link rel="alternate" hreflang="x-default" href="https://abko.github.io/wristrider-site/">
+<meta name="theme-color" content="#0b111a">
+<meta property="og:type" content="website">
+<meta property="og:locale" content="nl_NL">
+<meta property="og:locale:alternate" content="en_US">
+<meta property="og:site_name" content="Wrist Rider">
+<meta property="og:title" content="Wrist Rider – je GPX-route op je pols">
+<meta property="og:description" content="Wrist Rider leidt je op je Apple Watch langs GPX-routes tijdens het mountainbiken: een 3D-kaart die offline werkt, een tik voor elke bocht, de klims die komen, en elke rit in Apple Gezondheid.">
+<meta property="og:url" content="https://abko.github.io/wristrider-site/nl/">
+<meta property="og:image" content="https://abko.github.io/wristrider-site/img/og-nl.jpg">
+<meta property="og:image:width" content="1200">
+<meta property="og:image:height" content="630">
+<meta property="og:image:alt" content="Wrist Rider op de Apple Watch: de route als blauwe band met een bord voor de volgende bocht">
+<meta name="twitter:card" content="summary_large_image">
+<meta name="twitter:image" content="https://abko.github.io/wristrider-site/img/og-nl.jpg">
+<link rel="stylesheet" href="../style.css">
+<link rel="icon" type="image/png" sizes="32x32" href="../favicon-32.png">
+<link rel="apple-touch-icon" href="../apple-touch-icon.png">
+<script type="application/ld+json">
+{
+ "@context": "https://schema.org",
+ "@graph": [
+  {
+   "@type": "WebSite",
+   "@id": "https://abko.github.io/wristrider-site/#website",
+   "name": "Wrist Rider",
+   "url": "https://abko.github.io/wristrider-site/",
+   "inLanguage": [
+    "en",
+    "nl"
+   ]
+  },
+  {
+   "@type": "MobileApplication",
+   "@id": "https://abko.github.io/wristrider-site/#app",
+   "name": "Wrist Rider",
+   "description": "Wrist Rider leidt je op je Apple Watch langs GPX-routes tijdens het mountainbiken: een 3D-kaart die offline werkt, een tik voor elke bocht, de klims die komen, en elke rit in Apple Gezondheid.",
+   "operatingSystem": "iOS 27, watchOS 27",
+   "applicationCategory": "SportsApplication",
+   "inLanguage": "en",
+   "url": "https://abko.github.io/wristrider-site/nl/",
+   "image": "https://abko.github.io/wristrider-site/icon.png",
+   "featureList": [
+    "Het pad, geen stratenkaart",
+    "Bochten die je voelt",
+    "Zie de klim voordat je benen hem voelen",
+    "Je cijfers over de kaart",
+    "Weet waar je aan begint"
+   ],
+   "screenshot": [
+    {
+     "@type": "ImageObject",
+     "url": "https://abko.github.io/wristrider-site/img/wrist-rider-turn.jpg",
+     "caption": "Een bord boven de volgende bocht"
+    },
+    {
+     "@type": "ImageObject",
+     "url": "https://abko.github.io/wristrider-site/img/wrist-rider-climb.jpg",
+     "caption": "Op een klim, met de top in zicht"
+    },
+    {
+     "@type": "ImageObject",
+     "url": "https://abko.github.io/wristrider-site/img/wrist-rider-heart.jpg",
+     "caption": "Hartslag, zone en calorieën"
+    },
+    {
+     "@type": "ImageObject",
+     "url": "https://abko.github.io/wristrider-site/img/wrist-rider-route.jpg",
+     "caption": "De route, voor de start"
+    }
+   ],
+   "offers": {
+    "@type": "Offer",
+    "price": "0",
+    "priceCurrency": "EUR"
+   },
+   "author": {
+    "@type": "Person",
+    "name": "Abko Wijma"
+   },
+   "isPartOf": {
+    "@id": "https://abko.github.io/wristrider-site/#website"
+   }
+  },
+  {
+   "@type": "FAQPage",
+   "mainEntity": [
+    {
+     "@type": "Question",
+     "name": "Is Wrist Rider gratis?",
+     "acceptedAnswer": {
+      "@type": "Answer",
+      "text": "Ja. Wrist Rider is gratis, zonder reclame, account of in-app-aankopen."
+     }
+    },
+    {
+     "@type": "Question",
+     "name": "Welke Apple Watch heb ik nodig?",
+     "acceptedAnswer": {
+      "@type": "Answer",
+      "text": "Elke Apple Watch met watchOS 27. Wrist Rider is gemaakt en op het pad getest met een Apple Watch Ultra 3."
+     }
+    },
+    {
+     "@type": "Question",
+     "name": "Kan ik zonder mijn iPhone rijden?",
+     "acceptedAnswer": {
+      "@type": "Answer",
+      "text": "Ja. Staan de route en de kaart op de watch, dan doet de watch alles zelf."
+     }
+    },
+    {
+     "@type": "Question",
+     "name": "Werkt het in mijn land?",
+     "acceptedAnswer": {
+      "@type": "Answer",
+      "text": "Wrist Rider werkt overal waar je een GPX-route hebt. De offline kaart komt van Freizeitkarte, met kaarten van veel, vooral Europese, landen. Kijk in de lijst in de tab Maps."
+     }
+    },
+    {
+     "@type": "Question",
+     "name": "Kan ik in de app een route maken?",
+     "acceptedAnswer": {
+      "@type": "Answer",
+      "text": "Nee. Maak de route in een planner die je prettig vindt, exporteer hem als GPX en importeer hem in Wrist Rider."
+     }
+    },
+    {
+     "@type": "Question",
+     "name": "Kan de app mijlen tonen?",
+     "acceptedAnswer": {
+      "@type": "Answer",
+      "text": "Nog niet. Afstanden zijn in kilometers en hoogtes in meters."
+     }
+    }
+   ]
+  }
+ ]
+}
+</script>
+</head>
+<body class="home">
+<main>
+<header>
+  <img src="../icon.png" alt="Het app-icoon van Wrist Rider" width="56" height="56">
+  <div><p class="name">Wrist Rider</p><p>Apple Watch · iPhone</p></div>
+</header>
+<nav class="lang" aria-label="Taal"><a href="../" hreflang="en" lang="en">English</a> · <strong>Nederlands</strong> · <a href="../support/#nl">Help</a> · <a href="../privacy/#nl">Privacy</a></nav>
+
+<h1>Je GPX-route op je pols</h1>
+<p class="lead">Wrist Rider toont je route op je Apple Watch terwijl je mountainbiket. Je ziet het pad voor je op een 3D-kaart, voelt een tik voor elke bocht en weet welke klim eraan komt. Je telefoon kan in je zak blijven, of thuis.</p>
+
+<figure class="hero"><img src="../img/wrist-rider-apple-watch.jpg" alt="Drie Apple Watches met Wrist Rider: een klimbord boven de route, een bocht naar links en het profiel van de klim" width="1800" height="900"></figure>
+
+<section class="soon" aria-labelledby="download">
+  <h2 id="download">Binnenkort in de App Store</h2>
+  <p>Gratis, voor Apple Watch met watchOS 27 en iPhone met iOS 27. De watch-app zit bij de iPhone-app. De app is in het Engels.</p>
+</section>
+
+<section class="feature" aria-labelledby="trail">
+  <div>
+    <h2 id="trail">Het pad, geen stratenkaart</h2>
+    <p>De Trail View tekent de paden om je heen als banen op een donkere ondergrond, met je route in helder blauw erop. De kaart draait met je mee en je leest hem in één oogopslag.</p><p>De kaart staat op de watch zelf, dus je hebt geen telefoon en geen bereik nodig.</p>
+  </div>
+  <figure><img src="../img/wrist-rider-turn.jpg" alt="De route als blauwe band, met een geel bord voor een bocht naar links waar het pad op een weg komt" width="560" height="640" loading="lazy"><figcaption>Een bord boven de volgende bocht</figcaption></figure>
+</section>
+
+<section aria-labelledby="turns">
+  <h2 id="turns">Bochten die je voelt</h2>
+  <p>Eén tik op je pols is links, twee tikken is rechts. Wrist Rider vergelijkt je route met de paden op de kaart. Zo krijg je een seintje waar je verkeerd kunt rijden en blijft het stil waar het pad gewoon een bocht maakt.</p><p>Van de route af? Dan hoor je dat en zie je de weg terug.</p>
+</section>
+
+<section class="feature flip" aria-labelledby="climbs">
+  <div>
+    <h2 id="climbs">Zie de klim voordat je benen hem voelen</h2>
+    <p>Aan de voet van de volgende klim staat een oranje bord met de hoogte, de lengte en het stijgingspercentage. Op de klim zelf zie je het profiel in de kleuren van de helling en hoe ver het nog is tot de top.</p>
+  </div>
+  <figure><img src="../img/wrist-rider-climb.jpg" alt="De klim in geel, met het profiel eronder en de tekst Top 557 m, nog 23 m omhoog, 4 procent" width="560" height="640" loading="lazy"><figcaption>Op een klim, met de top in zicht</figcaption></figure>
+</section>
+
+<section class="feature" aria-labelledby="numbers">
+  <div>
+    <h2 id="numbers">Je cijfers over de kaart</h2>
+    <p>Snelheid, hartslag en zone, de afstand en hoogtemeters die nog komen, het profiel van de hele route: met dubbeltikken of de actieknop ga je naar de volgende, zonder de kaart te verlaten.</p>
+  </div>
+  <figure><img src="../img/wrist-rider-heart.jpg" alt="De kaart met daaronder hartslag 148, zone 3 en 312 kcal" width="560" height="640" loading="lazy"><figcaption>Hartslag, zone en calorieën</figcaption></figure>
+</section>
+
+<section class="feature flip" aria-labelledby="before">
+  <div>
+    <h2 id="before">Weet waar je aan begint</h2>
+    <p>Voor je vertrekt toont de watch hoe lang de route is, hoeveel je klimt en hoe lang je er in jouw tempo over doet. Zonder route rijden kan ook.</p>
+  </div>
+  <figure><img src="../img/wrist-rider-route.jpg" alt="De Amerongen loop: 18,83 km, 316 hoogtemeters, ongeveer 1 uur en 15 minuten bij 15 km/u, 8 klims, en een startknop" width="560" height="640" loading="lazy"><figcaption>De route, voor de start</figcaption></figure>
+</section>
+
+<section aria-labelledby="iphone">
+  <h2 id="iphone">En op de iPhone</h2>
+  <ul><li><strong>Importeer GPX</strong> uit Bestanden, of deel een route met Wrist Rider vanuit een andere app of een website.</li><li><strong>Offline kaarten</strong> per land of regio van Freizeitkarte, gemaakt van OpenStreetMap. De app tekent de kaart van je route voor de watch.</li><li><strong>Hoogtes</strong> voor routes die ze missen, uit nationale hoogtemodellen waar die er zijn.</li><li><strong>Je ritten</strong>, gelezen uit Apple Gezondheid: het spoor, de klims en je hartslag.</li></ul>
+</section>
+
+<section aria-labelledby="how">
+  <h2 id="how">Zo werkt het</h2>
+  <ol><li>Download de offline kaart van je land in de tab <strong>Maps</strong>, via wifi.</li><li>Importeer een GPX-bestand. Geen bij de hand? Tik op <strong>Try an Example Route</strong>; die heeft zijn eigen kaart bij zich.</li><li>Open de route en zet <strong>On Apple Watch</strong> aan. De kaart gaat mee.</li><li>Open Wrist Rider op de watch, kies de route en tik op <strong>Start</strong>.</li></ol>
+</section>
+
+<section aria-labelledby="safety">
+  <h2 id="safety">Rijd met beleid</h2>
+  <p>Wrist Rider is een hulpmiddel, geen garantie. Kaarten en routes kunnen fout of verouderd zijn. Let op het pad, volg de borden en de regels ter plaatse, en kijk alleen op je watch als het veilig is.</p>
+</section>
+
+<section aria-labelledby="privacy">
+  <h2 id="privacy">Privacy</h2>
+  <p>Geen account, geen reclame, geen tracking. Je ritten staan in Apple Gezondheid en je routes op je eigen apparaten. Lees het <a href="../privacy/#nl">privacybeleid</a>.</p>
+</section>
+
+<section aria-labelledby="faq">
+  <h2 id="faq">Veelgestelde vragen</h2>
+  <dl>
+    <dt>Is Wrist Rider gratis?</dt>
+    <dd>Ja. Wrist Rider is gratis, zonder reclame, account of in-app-aankopen.</dd>
+    <dt>Welke Apple Watch heb ik nodig?</dt>
+    <dd>Elke Apple Watch met watchOS 27. Wrist Rider is gemaakt en op het pad getest met een Apple Watch Ultra 3.</dd>
+    <dt>Kan ik zonder mijn iPhone rijden?</dt>
+    <dd>Ja. Staan de route en de kaart op de watch, dan doet de watch alles zelf.</dd>
+    <dt>Werkt het in mijn land?</dt>
+    <dd>Wrist Rider werkt overal waar je een GPX-route hebt. De offline kaart komt van Freizeitkarte, met kaarten van veel, vooral Europese, landen. Kijk in de lijst in de tab Maps.</dd>
+    <dt>Kan ik in de app een route maken?</dt>
+    <dd>Nee. Maak de route in een planner die je prettig vindt, exporteer hem als GPX en importeer hem in Wrist Rider.</dd>
+    <dt>Kan de app mijlen tonen?</dt>
+    <dd>Nog niet. Afstanden zijn in kilometers en hoogtes in meters.</dd>
+  </dl>
+  <p>Nog een vraag? Kijk op de <a href="../support/#nl">helppagina</a>.</p>
+</section>
+
+<div class="kofi">
+  <p><strong>Plezier van Wrist Rider?</strong> De app is gratis. Wil je iets terugdoen, dan kun je me op een kop koffie trakteren.</p>
+  <a class="button" href="https://ko-fi.com/appwinkel" rel="noopener">☕ Steun via Ko-fi</a>
+</div>
+
+<footer><p>Kaarten: FZK project (CC BY 3.0), kaartgegevens © <a href="https://www.openstreetmap.org/copyright">OpenStreetMap-bijdragers</a>.</p>© 2026 Abko Wijma · <a href="../support/#nl">Help</a> · <a href="../privacy/#nl">Privacy</a> · <a href="../" hreflang="en">English</a></footer>
+</main>
+</body>
+</html>
