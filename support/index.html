@@ -19,17 +19,24 @@
 <meta name="twitter:card" content="summary_large_image">
 <meta name="twitter:image" content="https://abko.github.io/wristrider-site/img/og-en.jpg">
 <link rel="stylesheet" href="../style.css">
+<link rel="stylesheet" href="../frame.css">
 <link rel="icon" type="image/png" sizes="32x32" href="../favicon-32.png">
 <link rel="apple-touch-icon" href="../apple-touch-icon.png">
 </head>
 <body>
+<!-- shared header: scripts/site.swift --frame -->
+<header class="site-header"><div>
+  <a class="brand" href="../"><img src="../apple-touch-icon.png" alt="App icon of Wrist Rider" width="40" height="40"><span><strong>Wrist Rider</strong><small>Apple Watch · iPhone</small></span></a>
+  <nav aria-label="Pages">
+    <a href="../">Home</a>
+    <a href="../support/" aria-current="page">Help</a>
+    <a href="../privacy/">Privacy</a>
+    <a href="#nl" lang="nl">Nederlands</a>
+  </nav>
+</div></header>
+<!-- end of shared header -->
 <main>
-<header>
-  <img src="../icon.png" alt="The Wrist Rider app icon" width="56" height="56">
-  <div><h1>Help</h1><p>Wrist Rider</p></div>
-</header>
-<nav class="lang"><a href="#nl">Nederlands hieronder</a> · <a href="../privacy/">Privacy policy</a> · <a href="../">Wrist Rider</a></nav>
-
+<h1>Help</h1>
 <p class="summary"><strong>Contact:</strong> <a href="mailto:appwinkel@icloud.com">appwinkel@icloud.com</a>. Please include your Apple Watch and iPhone model, their system versions and what happened. If it is about a route, attach its GPX file if you don't mind sharing it.</p>
 
 <h3>Frequently asked questions</h3>
@@ -86,8 +93,17 @@
   <dd>Nee, Wrist Rider is gratis.</dd>
 </dl>
 </div>
-
-<footer>© 2026 Abko Wijma · <a href="../">Wrist Rider</a> · <a href="../privacy/">Privacy</a></footer>
 </main>
+<!-- shared footer: scripts/site.swift --frame -->
+<footer class="site-footer"><div>
+  <h2>Other apps</h2>
+  <ul>
+    <li><a href="https://abko.github.io/chargers-site/en/" hreflang="en"><img src="https://abko.github.io/chargers-site/apple-touch-icon.png" alt="App icon of Available chargers" width="44" height="44" loading="lazy"><span><strong>Available chargers</strong>See live which EV charger in the Netherlands is free.</span></a></li>
+    <li><a href="https://abko.github.io/moonlightning-site/" hreflang="en"><img src="https://abko.github.io/moonlightning-site/apple-touch-icon.png" alt="App icon of MoonLightning" width="44" height="44" loading="lazy"><span><strong>MoonLightning</strong>A remote for your MoonLight lights.</span></a></li>
+  </ul>
+  <p>Maps: FZK project (CC BY 3.0), map data © <a href="https://www.openstreetmap.org/copyright">OpenStreetMap contributors</a>.</p>
+  <p>© 2026 Abko Wijma · <a href="mailto:appwinkel@icloud.com">appwinkel@icloud.com</a></p>
+</div></footer>
+<!-- end of shared footer -->
 </body>
 </html>

@@ -24,6 +24,7 @@
 <meta name="twitter:card" content="summary_large_image">
 <meta name="twitter:image" content="https://abko.github.io/wristrider-site/img/og-en.jpg">
 <link rel="stylesheet" href="style.css">
+<link rel="stylesheet" href="frame.css">
 <link rel="icon" type="image/png" sizes="32x32" href="favicon-32.png">
 <link rel="apple-touch-icon" href="apple-touch-icon.png">
 <script type="application/ld+json">
@@ -97,10 +98,10 @@
    "mainEntity": [
     {
      "@type": "Question",
-     "name": "Is Wrist Rider free?",
+     "name": "Does Wrist Rider have ads or an account?",
      "acceptedAnswer": {
       "@type": "Answer",
-      "text": "Yes. Wrist Rider is free, with no ads, account or in-app purchases."
+      "text": "No. There are no ads, no account and no in-app purchases."
      }
     },
     {
@@ -150,13 +151,19 @@
 </script>
 </head>
 <body class="home">
+<!-- shared header: scripts/site.swift --frame -->
+<header class="site-header"><div>
+  <a class="brand" href="./"><img src="apple-touch-icon.png" alt="App icon of Wrist Rider" width="40" height="40"><span><strong>Wrist Rider</strong><small>Apple Watch · iPhone</small></span></a>
+  <nav aria-label="Pages">
+    <a href="./" aria-current="page">Home</a>
+    <a href="support/">Help</a>
+    <a href="privacy/">Privacy</a>
+    <a href="nl/" hreflang="nl" lang="nl">Nederlands</a>
+    <a class="tip" href="https://ko-fi.com/appwinkel" rel="noopener" aria-label="Buy me a coffee">☕ <span>Buy me a </span>coffee</a>
+  </nav>
+</div></header>
+<!-- end of shared header -->
 <main>
-<header>
-  <img src="icon.png" alt="The Wrist Rider app icon" width="56" height="56">
-  <div><p class="name">Wrist Rider</p><p>Apple Watch · iPhone</p></div>
-</header>
-<nav class="lang" aria-label="Language"><strong>English</strong> · <a href="nl/" hreflang="nl" lang="nl">Nederlands</a> · <a href="support/">Help</a> · <a href="privacy/">Privacy</a></nav>
-
 <h1>Ride GPX trails from your wrist</h1>
 <p class="lead">Wrist Rider shows your route on your Apple Watch while you mountain bike. You see the trail ahead on a 3D map, feel a tap before each turn, and know which climb is coming. Your phone can stay in your pocket, or at home.</p>
 
@@ -164,7 +171,7 @@
 
 <section class="soon" aria-labelledby="download">
   <h2 id="download">Coming soon to the App Store</h2>
-  <p>Free, for Apple Watch with watchOS 27 and iPhone with iOS 27. The watch app comes with the iPhone app. The app is in English.</p>
+  <p>For Apple Watch with watchOS 27 and iPhone with iOS 27. The watch app comes with the iPhone app. The app is in English.</p>
 </section>
 
 <section class="feature" aria-labelledby="trail">
@@ -206,7 +213,7 @@
 
 <section aria-labelledby="iphone">
   <h2 id="iphone">And on the iPhone</h2>
-  <ul><li><strong>Import GPX</strong> from Files, or share it to Wrist Rider from another app or a website.</li><li><strong>Offline maps</strong> per country or region from Freizeitkarte, made from OpenStreetMap. The app draws the map of your route for the watch.</li><li><strong>Heights</strong> for routes that have none, from national height models where they exist.</li><li><strong>Your rides</strong>, read from Apple Health: the track, the climbs and your heart rate.</li></ul>
+  <ul><li><strong>Import GPX</strong> from Files, or share it to Wrist Rider from another app or a website.</li><li><strong>Offline maps</strong> per country or region from Freizeitkarte, made from OpenStreetMap. The app draws the map of your route for the watch.</li><li><strong>Your rides</strong>, read from Apple Health: the track, the climbs and your heart rate.</li></ul>
 </section>
 
 <section aria-labelledby="how">
@@ -227,8 +234,8 @@
 <section aria-labelledby="faq">
   <h2 id="faq">Frequently asked questions</h2>
   <dl>
-    <dt>Is Wrist Rider free?</dt>
-    <dd>Yes. Wrist Rider is free, with no ads, account or in-app purchases.</dd>
+    <dt>Does Wrist Rider have ads or an account?</dt>
+    <dd>No. There are no ads, no account and no in-app purchases.</dd>
     <dt>Which Apple Watch do I need?</dt>
     <dd>Any Apple Watch that runs watchOS 27. Wrist Rider was made and tested on the trail with an Apple Watch Ultra 3.</dd>
     <dt>Can I ride without my iPhone?</dt>
@@ -244,11 +251,20 @@
 </section>
 
 <div class="kofi">
-  <p><strong>Enjoy Wrist Rider?</strong> The app is free. If you'd like to say thanks, you can buy me a coffee.</p>
+  <p><strong>Enjoy Wrist Rider?</strong> If you'd like to say thanks, you can buy me a coffee.</p>
   <a class="button" href="https://ko-fi.com/appwinkel" rel="noopener">☕ Support on Ko-fi</a>
 </div>
-
-<footer><p>Maps: FZK project (CC BY 3.0), map data © <a href="https://www.openstreetmap.org/copyright">OpenStreetMap contributors</a>.</p>© 2026 Abko Wijma · <a href="support/">Help</a> · <a href="privacy/">Privacy</a> · <a href="nl/" hreflang="nl">Nederlands</a></footer>
 </main>
+<!-- shared footer: scripts/site.swift --frame -->
+<footer class="site-footer"><div>
+  <h2>Other apps</h2>
+  <ul>
+    <li><a href="https://abko.github.io/chargers-site/en/" hreflang="en"><img src="https://abko.github.io/chargers-site/apple-touch-icon.png" alt="App icon of Available chargers" width="44" height="44" loading="lazy"><span><strong>Available chargers</strong>See live which EV charger in the Netherlands is free.</span></a></li>
+    <li><a href="https://abko.github.io/moonlightning-site/" hreflang="en"><img src="https://abko.github.io/moonlightning-site/apple-touch-icon.png" alt="App icon of MoonLightning" width="44" height="44" loading="lazy"><span><strong>MoonLightning</strong>A remote for your MoonLight lights.</span></a></li>
+  </ul>
+  <p>Maps: FZK project (CC BY 3.0), map data © <a href="https://www.openstreetmap.org/copyright">OpenStreetMap contributors</a>.</p>
+  <p>© 2026 Abko Wijma · <a href="mailto:appwinkel@icloud.com">appwinkel@icloud.com</a></p>
+</div></footer>
+<!-- end of shared footer -->
 </body>
 </html>
