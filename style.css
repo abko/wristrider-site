@@ -29,7 +29,7 @@ li { margin: .3rem 0; }
 .feature figure { margin: 0; }
 .feature img { width: 100%; height: auto; border-radius: 22px; border: 1px solid var(--card); display: block; box-shadow: 0 8px 28px rgba(0,0,0,.18); }
 .feature figcaption { color: var(--muted); font-size: .85rem; margin-top: .45rem; text-align: center; }
-.feature h2 { margin-top: 0; }
+.feature h2, .feature h3 { margin-top: 0; }
 .feature.wide { grid-template-columns: 1fr; gap: 1rem; }
 .feature.wide figure { max-width: none; }
 .kofi { background: var(--card); border-radius: 18px; padding: 1.1rem 1.3rem; margin: 3rem 0 1rem; display: flex; gap: 1.2rem; align-items: center; flex-wrap: wrap; }
