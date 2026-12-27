@@ -27,11 +27,17 @@
 <!-- shared header: scripts/site.swift --frame -->
 <header class="site-header"><div>
   <a class="brand" href="../"><img src="../apple-touch-icon.png" alt="App icon of Wrist Rider" width="40" height="40"><span><strong>Wrist Rider</strong><small>Apple Watch · iPhone</small></span></a>
-  <nav aria-label="Pages">
+  <nav aria-label="Pages" lang="en" data-language="en">
     <a href="../">Home</a>
-    <a href="../support/" aria-current="page">Help</a>
-    <a href="../privacy/">Privacy</a>
+    <a href="../support/#en" aria-current="page">Help</a>
+    <a href="../privacy/#en">Privacy</a>
     <a href="#nl" lang="nl">Nederlands</a>
+  </nav>
+  <nav aria-label="Pagina's" lang="nl" data-language="nl" hidden>
+    <a href="../nl/">Home</a>
+    <a href="../support/#nl" aria-current="page">Hulp</a>
+    <a href="../privacy/#nl">Privacy</a>
+    <a href="#en" lang="en">English</a>
   </nav>
 </div></header>
 <!-- end of shared header -->
@@ -48,7 +54,7 @@
   <dt>The watch shows my route without paths around it.</dt>
   <dd>The offline map of the route isn't on the watch yet. Download the map of the country on the iPhone first. The app then draws the route's map and sends it to the watch; keep the two close together, with the watch on its charger if it takes long.</dd>
   <dt>The watch says "No detail map here", and the map will not zoom in.</dt>
-  <dd>The watch has only the overview map of that place. For a route, download the map of its country on the iPhone and wait until the route's map is on the watch. For rides without a route, make a detail map of the area on the iPhone, under Maps → Free-ride map, and keep the watch close until it has arrived.</dd>
+  <dd>The watch has only the overview map of that place. For a route, download the map of its country on the iPhone and wait until the route's map is on the watch. For rides without a route, make a detail map of the area on the iPhone, under Maps → Free-ride maps, and keep the watch close until it has arrived. You can have up to five such maps, each around its own place; the watch uses the one you are in.</dd>
   <dt>What do the taps mean?</dt>
   <dd>One tap is left, two taps are right. A sharp turn plays its taps twice, and one soft tap means straight on past a side path.</dd>
   <dt>I get a turn I don't need, or miss one.</dt>
@@ -78,13 +84,13 @@
 <h3>Veelgestelde vragen</h3>
 <dl>
   <dt>Hoe krijg ik een route in de app?</dt>
-  <dd>Open op de iPhone een GPX-bestand in Bestanden, of gebruik de deelknop in een andere app of op een website en kies Wrist Rider. Geen route bij de hand? Tik op <strong>Try an Example Route</strong> in de lege tab Routes, of download <a href="../samples/amerongen-loop.gpx" download>dezelfde route als GPX</a>. Het is een gemarkeerde route bij Amerongen. Om die te rijden heb je een vignet nodig (mtb-utrechtseheuvelrug.nl).</dd>
+  <dd>Open op de iPhone een GPX-bestand in Bestanden, of gebruik de deelknop in een andere app of op een website en kies Wrist Rider. Geen route bij de hand? Tik op <strong>Probeer een voorbeeldroute</strong> in de lege tab Routes, of download <a href="../samples/amerongen-loop.gpx" download>dezelfde route als GPX</a>. Het is een gemarkeerde route bij Amerongen. Om die te rijden heb je een vignet nodig (mtb-utrechtseheuvelrug.nl).</dd>
   <dt>De kaart blijft op 0% staan.</dt>
   <dd>Kaarten zijn groot, tot een paar GB, en downloaden daarom alleen via wifi. Maak verbinding met wifi; het downloaden gaat op de achtergrond door.</dd>
   <dt>De watch toont mijn route zonder paden eromheen.</dt>
   <dd>De offline kaart van de route staat nog niet op de watch. Download eerst de kaart van het land op de iPhone. De app tekent dan de kaart van de route en stuurt die naar de watch; houd ze dicht bij elkaar, met de watch aan de lader als het lang duurt.</dd>
   <dt>De watch zegt "Geen detailkaart hier" en de kaart zoomt niet verder in.</dt>
-  <dd>De watch heeft van die plek alleen de overzichtskaart. Download voor een route de kaart van het land op de iPhone en wacht tot de kaart van de route op de watch staat. Maak voor ritten zonder route een detailkaart van het gebied op de iPhone, onder Kaarten → Kaart voor vrije ritten, en houd de watch in de buurt tot die is aangekomen.</dd>
+  <dd>De watch heeft van die plek alleen de overzichtskaart. Download voor een route de kaart van het land op de iPhone en wacht tot de kaart van de route op de watch staat. Maak voor ritten zonder route een detailkaart van het gebied op de iPhone, onder Kaarten → Kaarten voor vrije ritten, en houd de watch in de buurt tot die is aangekomen. Je kunt vijf van zulke kaarten hebben, elk rond een eigen plek; de watch gebruikt de kaart waarin je bent.</dd>
   <dt>Wat betekenen de tikken?</dt>
   <dd>Eén tik is links, twee tikken is rechts. Bij een scherpe bocht komen de tikken twee keer, en één zachte tik betekent rechtdoor langs een zijpad.</dd>
   <dt>Ik krijg een aanwijzing te veel, of mis er een.</dt>
@@ -107,7 +113,7 @@
 </div>
 </main>
 <!-- shared footer: scripts/site.swift --frame -->
-<footer class="site-footer"><div>
+<footer class="site-footer" lang="en" data-language="en"><div>
   <h2>Other apps</h2>
   <ul>
     <li><a href="https://abko.github.io/chargers-site/en/" hreflang="en"><img src="https://abko.github.io/chargers-site/apple-touch-icon.png" alt="App icon of Available chargers" width="44" height="44" loading="lazy"><span><strong>Available chargers</strong>See live which EV charger in the Netherlands is free.</span></a></li>
@@ -117,6 +123,46 @@
   <p>Maps: FZK project (CC BY 3.0), map data © <a href="https://www.openstreetmap.org/copyright">OpenStreetMap contributors</a>.</p>
   <p>© 2026 Abko Wijma · <a href="mailto:appwinkel@icloud.com">appwinkel@icloud.com</a></p>
 </div></footer>
+<footer class="site-footer" lang="nl" data-language="nl" hidden><div>
+  <h2>Andere apps</h2>
+  <ul>
+    <li><a href="https://abko.github.io/chargers-site/" hreflang="nl"><img src="https://abko.github.io/chargers-site/apple-touch-icon.png" alt="Icoon van Available chargers" width="44" height="44" loading="lazy"><span><strong>Available chargers</strong>Zie live welke laadpaal vrij is, met de prijs per kWh.</span></a></li>
+    <li><a href="https://abko.github.io/moonlightning-site/nl/" hreflang="nl"><img src="https://abko.github.io/moonlightning-site/apple-touch-icon.png" alt="Icoon van MoonLightning" width="44" height="44" loading="lazy"><span><strong>MoonLightning</strong>Een afstandsbediening voor je MoonLight-lampen.</span></a></li>
+    <li><a href="https://abko.github.io/cubesolve-site/nl/" hreflang="nl"><img src="https://abko.github.io/cubesolve-site/apple-touch-icon.png" alt="Icoon van CubeSolve" width="44" height="44" loading="lazy"><span><strong>CubeSolve</strong>Scan je 3x3-kubus, los hem op en leer de methode.</span></a></li>
+  </ul>
+  <p>Kaarten: FZK project (CC BY 3.0), kaartgegevens © <a href="https://www.openstreetmap.org/copyright">OpenStreetMap-bijdragers</a>.</p>
+  <p>© 2026 Abko Wijma · <a href="mailto:appwinkel@icloud.com">appwinkel@icloud.com</a></p>
+</div></footer>
+<script>
+(function () {
+  var first = "en", second = "nl", main = document.querySelector("main");
+  var mark = main && main.querySelector('h2[id="' + second + '"]');
+  var parts = main ? [].slice.call(main.children) : [], at = parts.indexOf(mark);
+  if (at < 0) return;
+  function show() {
+    var named = location.hash.slice(1), wanted = first;
+    if (named === first || named === second) {
+      wanted = named;
+    } else {
+      var spoken = navigator.languages || [navigator.language || ""];
+      for (var i = 0; i < spoken.length; i++) {
+        var code = String(spoken[i]).toLowerCase().split("-")[0];
+        if (code === first || code === second) { wanted = code; break; }
+      }
+    }
+    parts.forEach(function (part, i) {
+      part.hidden = (i >= at) !== (wanted === second) || (i === at - 1 && part.tagName === "HR");
+    });
+    [].forEach.call(document.querySelectorAll("[data-language]"), function (part) {
+      part.hidden = part.getAttribute("data-language") !== wanted;
+    });
+    document.documentElement.lang = wanted;
+    if (named === wanted) window.scrollTo(0, 0);
+  }
+  window.addEventListener("hashchange", show);
+  show();
+})();
+</script>
 <!-- end of shared footer -->
 </body>
 </html>

@@ -27,11 +27,17 @@
 <!-- shared header: scripts/site.swift --frame -->
 <header class="site-header"><div>
   <a class="brand" href="../"><img src="../apple-touch-icon.png" alt="App icon of Wrist Rider" width="40" height="40"><span><strong>Wrist Rider</strong><small>Apple Watch · iPhone</small></span></a>
-  <nav aria-label="Pages">
+  <nav aria-label="Pages" lang="en" data-language="en">
     <a href="../">Home</a>
-    <a href="../support/">Help</a>
-    <a href="../privacy/" aria-current="page">Privacy</a>
+    <a href="../support/#en">Help</a>
+    <a href="../privacy/#en" aria-current="page">Privacy</a>
     <a href="#nl" lang="nl">Nederlands</a>
+  </nav>
+  <nav aria-label="Pagina's" lang="nl" data-language="nl" hidden>
+    <a href="../nl/">Home</a>
+    <a href="../support/#nl">Hulp</a>
+    <a href="../privacy/#nl" aria-current="page">Privacy</a>
+    <a href="#en" lang="en">English</a>
   </nav>
 </div></header>
 <!-- end of shared header -->
@@ -57,12 +63,12 @@
 <p>As with any internet connection, these services see your IP address. Their own policies say how they treat it.</p>
 
 <h3>Links and this site</h3>
-<p>Links in the app open in your browser, under those sites' own policies. This site is hosted on GitHub Pages, which may keep the usual server logs (see GitHub's privacy statement). It uses no cookies, analytics or embedded content. The Ko-fi link on the home page is a plain link: nothing of Ko-fi loads until you open it.</p>
+<p>Links in the app open in your browser, under those sites' own policies. This site is hosted on GitHub Pages, which may keep the usual server logs (see GitHub's privacy statement). It uses no cookies, analytics or embedded content.</p>
 
 <h3>Contact</h3>
 <p>If you email <a href="mailto:appwinkel@icloud.com">appwinkel@icloud.com</a>, your message and any file you attach are used only to answer you and to solve the problem, and not kept longer than needed for that.</p>
 
-<p class="updated">Last updated: 17 December 2026</p>
+<p class="updated">Last updated: 27 December 2026</p>
 
 <hr>
 
@@ -88,16 +94,16 @@
 <p>Zoals bij elke internetverbinding zien deze diensten je IP-adres. Hoe ze daarmee omgaan, staat in hun eigen beleid.</p>
 
 <h3>Links en deze site</h3>
-<p>Links in de app openen in je browser, onder het beleid van die sites. Deze site staat op GitHub Pages, dat de gebruikelijke serverlogboeken kan bijhouden (zie de privacyverklaring van GitHub). De site gebruikt geen cookies, analyse of ingesloten inhoud. De Ko-fi-link op de homepagina is een gewone link: er laadt niets van Ko-fi tot je hem opent.</p>
+<p>Links in de app openen in je browser, onder het beleid van die sites. Deze site staat op GitHub Pages, dat de gebruikelijke serverlogboeken kan bijhouden (zie de privacyverklaring van GitHub). De site gebruikt geen cookies, analyse of ingesloten inhoud.</p>
 
 <h3>Contact</h3>
 <p>Mail je naar <a href="mailto:appwinkel@icloud.com">appwinkel@icloud.com</a>, dan worden je bericht en eventuele bijlagen alleen gebruikt om je te antwoorden en het probleem op te lossen, en niet langer bewaard dan daarvoor nodig is.</p>
 
-<p class="updated">Laatst bijgewerkt: 17 december 2026</p>
+<p class="updated">Laatst bijgewerkt: 27 december 2026</p>
 </div>
 </main>
 <!-- shared footer: scripts/site.swift --frame -->
-<footer class="site-footer"><div>
+<footer class="site-footer" lang="en" data-language="en"><div>
   <h2>Other apps</h2>
   <ul>
     <li><a href="https://abko.github.io/chargers-site/en/" hreflang="en"><img src="https://abko.github.io/chargers-site/apple-touch-icon.png" alt="App icon of Available chargers" width="44" height="44" loading="lazy"><span><strong>Available chargers</strong>See live which EV charger in the Netherlands is free.</span></a></li>
@@ -107,6 +113,46 @@
   <p>Maps: FZK project (CC BY 3.0), map data © <a href="https://www.openstreetmap.org/copyright">OpenStreetMap contributors</a>.</p>
   <p>© 2026 Abko Wijma · <a href="mailto:appwinkel@icloud.com">appwinkel@icloud.com</a></p>
 </div></footer>
+<footer class="site-footer" lang="nl" data-language="nl" hidden><div>
+  <h2>Andere apps</h2>
+  <ul>
+    <li><a href="https://abko.github.io/chargers-site/" hreflang="nl"><img src="https://abko.github.io/chargers-site/apple-touch-icon.png" alt="Icoon van Available chargers" width="44" height="44" loading="lazy"><span><strong>Available chargers</strong>Zie live welke laadpaal vrij is, met de prijs per kWh.</span></a></li>
+    <li><a href="https://abko.github.io/moonlightning-site/nl/" hreflang="nl"><img src="https://abko.github.io/moonlightning-site/apple-touch-icon.png" alt="Icoon van MoonLightning" width="44" height="44" loading="lazy"><span><strong>MoonLightning</strong>Een afstandsbediening voor je MoonLight-lampen.</span></a></li>
+    <li><a href="https://abko.github.io/cubesolve-site/nl/" hreflang="nl"><img src="https://abko.github.io/cubesolve-site/apple-touch-icon.png" alt="Icoon van CubeSolve" width="44" height="44" loading="lazy"><span><strong>CubeSolve</strong>Scan je 3x3-kubus, los hem op en leer de methode.</span></a></li>
+  </ul>
+  <p>Kaarten: FZK project (CC BY 3.0), kaartgegevens © <a href="https://www.openstreetmap.org/copyright">OpenStreetMap-bijdragers</a>.</p>
+  <p>© 2026 Abko Wijma · <a href="mailto:appwinkel@icloud.com">appwinkel@icloud.com</a></p>
+</div></footer>
+<script>
+(function () {
+  var first = "en", second = "nl", main = document.querySelector("main");
+  var mark = main && main.querySelector('h2[id="' + second + '"]');
+  var parts = main ? [].slice.call(main.children) : [], at = parts.indexOf(mark);
+  if (at < 0) return;
+  function show() {
+    var named = location.hash.slice(1), wanted = first;
+    if (named === first || named === second) {
+      wanted = named;
+    } else {
+      var spoken = navigator.languages || [navigator.language || ""];
+      for (var i = 0; i < spoken.length; i++) {
+        var code = String(spoken[i]).toLowerCase().split("-")[0];
+        if (code === first || code === second) { wanted = code; break; }
+      }
+    }
+    parts.forEach(function (part, i) {
+      part.hidden = (i >= at) !== (wanted === second) || (i === at - 1 && part.tagName === "HR");
+    });
+    [].forEach.call(document.querySelectorAll("[data-language]"), function (part) {
+      part.hidden = part.getAttribute("data-language") !== wanted;
+    });
+    document.documentElement.lang = wanted;
+    if (named === wanted) window.scrollTo(0, 0);
+  }
+  window.addEventListener("hashchange", show);
+  show();
+})();
+</script>
 <!-- end of shared footer -->
 </body>
 </html>
